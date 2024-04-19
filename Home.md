@@ -1,5 +1,11 @@
 Welcome to the lab02b---Pipes wiki!
 
+Felipe Carvalho de Alencar, RA:10409804
+
+Helen Beatriz Motta, RA:10403718
+
+Priscila Tomé dos Santos, RA: 10403649
+
 Considere o exemplo fornecido para troca de mensagens entre pai e filho. Altere o programa de modo que a alteração da variável value se reflita no processo pai, ou seja, o último print do programa deve apresentar o seguinte resultado:
 
 PARENT: value = 20
